@@ -1,1 +1,1 @@
-# laboratorio-programacion
+# Lab1
